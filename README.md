@@ -40,7 +40,16 @@ This project is an interactive Power BI dashboard built to analyze Blinkit sales
 ---
 
 ## 📸 Screenshots
-(Add your dashboard images here)
+<p align="center">
+  <img src="Blinkit-Sales_dashboard.png" width="400"/> </p>
+  <br> 
+  <p align="center"> <img src="power_bi_full_screen.png" width="400"/> </p>
+  <br>
+  <p align="center"><img src="Data_Modelview.png" width="400"/> </p>
+  <br>
+  <p align ="center">
+  <img src="Excel_Dataset.png" width="400"/>
+</p>
 
 ---
 
@@ -58,7 +67,3 @@ This project is an interactive Power BI dashboard built to analyze Blinkit sales
 ## 📊 Conclusion
 This dashboard helps in understanding sales trends, outlet performance, and product visibility. It provides actionable insights that can support better business decision-making.
 
----
-
-## 🔗 Project Link
-(Add your Power BI live link here if available)
