@@ -63,7 +63,6 @@ This project is an interactive Power BI dashboard built to analyze Blinkit sales
 6. Explore the dashboard and interact with filters  
 
 ---
-
 ## 📊 Conclusion
 This dashboard helps in understanding sales trends, outlet performance, and product visibility. It provides actionable insights that can support better business decision-making.
 
